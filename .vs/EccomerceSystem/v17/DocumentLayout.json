@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\view_model\\orderdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:view_model\\orderdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\view_model\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:view_model\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__RofaidaLocalServer/EccoMerceSystem/True/SqlTable/dbo.products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__RofaidaLocalServer/EccoMerceSystem/True/SqlTable/dbo.customers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\repo\\irepo\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:repo\\irepo\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Migrations\\20260410114420_Eco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260410114420_Eco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|c:\\users\\rafida.hamada\\source\\repos\\eccomercesystem\\repo\\irepo\\iorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC9FC25-D6A0-4BCA-9EB1-C7D8B684387E}|EccomerceSystem.csproj|solutionrelative:repo\\irepo\\iorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\View_Model\\OrderDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "View_Model\\OrderDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\View_Model\\OrderDetailsViewModel.cs",
+              "RelativeToolTip": "View_Model\\OrderDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:12:59.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:36:17.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:38:12.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\View_Model\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "View_Model\\OrderViewModel.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\View_Model\\OrderViewModel.cs",
+              "RelativeToolTip": "View_Model\\OrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T11:46:53.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:22:28.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T12:20:18.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T12:20:35.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAswDcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T11:30:59.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T12:54:01.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "dbo.products [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__RofaidaLocalServer/EccoMerceSystem/True/SqlTable/dbo.products.sql",
+              "ToolTip": "dbo.products [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-10T12:58:01.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dbo.customers [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__RofaidaLocalServer/EccoMerceSystem/True/SqlTable/dbo.customers.sql",
+              "ToolTip": "dbo.customers [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-10T12:57:00.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepo.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Repo\\IRepo\\IProductRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\IRepo\\IProductRepo.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Repo\\IRepo\\IProductRepo.cs",
+              "RelativeToolTip": "Repo\\IRepo\\IProductRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:09:52.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260410114420_Eco.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Migrations\\20260410114420_Eco.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260410114420_Eco.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Migrations\\20260410114420_Eco.cs",
+              "RelativeToolTip": "Migrations\\20260410114420_Eco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T11:44:20.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IOrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Repo\\IRepo\\IOrderRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\IRepo\\IOrderRepo.cs",
+              "ToolTip": "C:\\Users\\rafida.hamada\\source\\repos\\EccomerceSystem\\Repo\\IRepo\\IOrderRepo.cs",
+              "RelativeToolTip": "Repo\\IRepo\\IOrderRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T11:30:55.516Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

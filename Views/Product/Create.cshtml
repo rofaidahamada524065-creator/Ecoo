@@ -1,0 +1,24 @@
+﻿@model EccomerceSystem.Models.Product
+<a asp-action="Index">Back</a>
+<form method="post" class="table">
+    <div>
+        <label>productName</label>
+        <input asp-for="productName"/>
+    </div>
+    <div>
+        <label>description</label>
+        <input asp-for="description" />
+    </div>
+    <div>
+        <label>StockQuantity</label>
+        <input asp-for="StockQuantity" />
+    </div>
+    <div>
+        <label >Price</label>
+        <input asp-for="price" />
+    </div>
+
+
+    <button asp-action="Create" type="submit">create</button>
+</form>
+

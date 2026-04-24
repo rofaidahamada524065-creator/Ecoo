@@ -1,0 +1,38 @@
+﻿@model EccomerceSystem.View_Model.OrderViewModel
+<h2>Add Order</h2>
+<a asp-action="Index" class="btn btn-outline-primary" >Back</a>
+<form method="post" class="table">
+    
+    <div>
+        <label></label>
+        <select asp-for="CustomerId" class="form-control">
+            <option value="">Select Customer</option>
+            @foreach (var user in Model.customers)
+            {
+                <option value="@user.CustomerId">@user.CustomerName</option>
+            }
+        </select>
+    </div>
+    <div>
+        <label></label>
+        <select asp-for="ProductId" class="form-control">
+            <option value="">Select Product</option>
+            @foreach (var user in Model.products)
+            {
+                <option value="@user.productId">@user.productName</option>
+            }
+        </select>
+    </div>
+    <div>
+        <label asp-for="OrderDate"></label>
+        <input asp-for="OrderDate" />
+       
+    </div>
+    <div>
+        <label asp-for="StockQuantity"></label>
+        <input asp-for="StockQuantity" />
+
+    </div>
+    <button type="submit" class="btn btn-outline-primary">Add</button>
+
+</form>

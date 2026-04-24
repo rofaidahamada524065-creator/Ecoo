@@ -1,0 +1,35 @@
+﻿@model List<Product>
+<h2>Ordet</h2>
+<a asp-action="Create" class="btn btn-outline-primary">Add new order</a>
+<table class="table">
+    <tr>
+        <td>productId</td>
+        <td>productName</td>
+        <td>StockQuantity</td>
+        <td>description</td>
+        <td>Price</td>
+        <td>Acction</td>
+    </tr>
+    <table>
+    <tr>
+        <td></td>
+    </tr>
+    <thead>
+            @foreach(var o in Model)
+            {
+                <tr>
+                    <td>
+                        @o.productId 
+                    </td>
+                    <td>@o.productName</td>
+                    <td>@o.StockQuantity</td>
+                    <td>@o.description</td>
+                    <td>@o.price</td>
+                    <td><a asp-action="Edit" class="btn btn-outline-primary" asp-route-id="@o.productId">Edit</a></td>
+                    <td><a asp-action="Delete" class="btn btn-outline-primary" asp-route-id="@o.productId">Delete</a></td>
+                  
+                </tr>
+            }
+        </thead>
+</table>
+</table>
